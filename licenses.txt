@@ -2,6 +2,10 @@ Open-source work used in CoDriver
 
 Framework7 Icons - MIT License - Copyright (c) Vladimir Kharlampidi - https://framework7.io/icons/
 Material Design Icons - Apache License 2.0 - Pictogrammers - https://pictogrammers.com/ - https://www.apache.org/licenses/LICENSE-2.0
+Ionicons (school, fast food) - MIT License - Copyright (c) Ionic - https://ionic.io/ionicons
+Phosphor Icons (beer, cross) - MIT License - Copyright (c) Phosphor Icons - https://phosphoricons.com/
+With Icons (taco) - MIT License - https://github.com/withevergrow/withicons
+MingCute (traffic light) - Apache License 2.0 - https://www.mingcute.com/ - https://www.apache.org/licenses/LICENSE-2.0
 GlassKit (glass highlight) - MIT License - Copyright (c) 2026 Jungherz GmbH - https://github.com/JUNGHERZ/GlassKit
 MapLibre GL JS - BSD 3-Clause License - https://github.com/maplibre/maplibre-gl-js
 React and Motion - MIT License
